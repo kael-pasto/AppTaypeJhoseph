@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AppTaypeJhoseph</string>
+    <string name="textusuario">Código Paciente</string>
+    <string name="textpassword">Password</string>
+    <string name="textlogin">INGRESAR</string>
+    <string name="nav_fotos">Fotos</string>
+    <string name="nav_perfil">Mi Perfil</string>
+</resources>
